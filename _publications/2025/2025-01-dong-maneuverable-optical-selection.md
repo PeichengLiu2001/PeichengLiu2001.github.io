@@ -5,15 +5,10 @@ selected:       false
 pub:            "ACS Photonics"
 pub_date:       "2025"
 authors:
-  - Y. Dong
-  - Hao Wu
-  - X. Zhai
-  - B. Li
-  - Q. Xie
-  - Z. Xiong
+  - Yifan Dong
+  - ...
   - Peicheng Liu
-  - Y. Li
-  - Y. Ren
+  - Yuan Ren#
 links:
   DOI: https://doi.org/10.1021/acsphotonics.4c02319
 ---

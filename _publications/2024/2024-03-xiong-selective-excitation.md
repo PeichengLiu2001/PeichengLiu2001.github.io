@@ -6,15 +6,9 @@ pub:            "Nano Letters"
 pub_date:       "2024"
 authors:
   - Zhenyu Xiong
-  - Hao Wu
-  - Yuanwen Cai
-  - Xiaokun Zhai
-  - Tong Liu
-  - Baili Li
-  - Tieling Song
-  - Longfei Guo
-  - Zhengliang Liu
-  - Yifan Dong
+  - ...
+  - Peicheng Liu
+  - Yuan Ren#
 links:
   DOI: https://doi.org/10.1021/acs.nanolett.4c00634
 ---

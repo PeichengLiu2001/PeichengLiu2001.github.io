@@ -6,11 +6,10 @@ pub:            "Sensors"
 pub_date:       "2026"
 authors:
   - Xingchen Hu
-  - Hao Wu
-  - Yong Gao
-  - Beibei Zhang
+  - Hao Wu#
+  - ...
   - Peicheng Liu
-  - Songlin Chen
+  - ...
 links:
   DOI: https://doi.org/10.3390/s26165078
 ---

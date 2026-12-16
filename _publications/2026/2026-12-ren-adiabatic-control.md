@@ -6,10 +6,8 @@ pub:            "Chinese Journal of Physics"
 pub_date:       "2026"
 authors:
   - Yuan Ren
-  - Peicheng Liu
-  - Xingchen Hu
-  - Ao-Lin Guo
-  - Hao Wu
+  - Peicheng Liu#
+  - ...
 links:
   DOI: https://doi.org/10.1016/j.cjph.2026.09.034
 ---

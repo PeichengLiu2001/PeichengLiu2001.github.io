@@ -11,8 +11,8 @@ authors:
   - Zifan Wang
   - Yihan Wang
   - Shujin Li
-  - Hao Wu
-  - Yuan Ren
+  - Hao Wu#
+  - Yuan Ren#
 links:
   DOI: https://doi.org/10.1016/j.physleta.2026.132451
 ---
